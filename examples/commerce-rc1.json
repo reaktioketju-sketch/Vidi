@@ -1,0 +1,18 @@
+{
+  "template": "commerce",
+  "brand": {
+    "name": "DEMO GOODS",
+    "background": "#062d35",
+    "accent": "#f3c76e",
+    "text": "#dff7f0"
+  },
+  "headline": "Everyday essentials",
+  "detail": "Simple design. Made for daily use.",
+  "cta": "Explore the range",
+  "media": {
+    "kind": "image",
+    "path": "demo/commerce.svg"
+  },
+  "duration": 6,
+  "fit": "contain"
+}

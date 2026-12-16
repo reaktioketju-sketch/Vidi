@@ -1,0 +1,16 @@
+import {readFileSync,mkdirSync,writeFileSync} from 'node:fs';
+import {execFileSync} from 'node:child_process';
+import {resolve} from 'node:path';
+import {validate} from './validate.mjs';
+const [job,format='square',dest='out/campaign.mp4']=process.argv.slice(2);
+const formats={square:['CampaignSquare',1080,1080],vertical:['CampaignVertical',1080,1920],wide:['CampaignWide',1920,1080]};
+if(!job||!Object.hasOwn(formats,format)||!dest.endsWith('.mp4'))throw Error('Usage: node scripts/campaign.mjs JOB.json square|vertical|wide OUTPUT.mp4');
+const p=validate(JSON.parse(readFileSync(job,'utf8')));
+const [id,w,h]=formats[format];
+const abs=resolve(dest);mkdirSync(resolve(abs,'..'),{recursive:true});
+const browser=process.env.CHROMIUM_PATH?['--browser-executable='+process.env.CHROMIUM_PATH]:[];
+const args=['remotion','render','src/index.tsx',id,abs,'--props='+resolve(job),'--codec=h264','--concurrency=2',...browser];
+execFileSync(process.platform==='win32'?'npx.cmd':'npx',args,{stdio:'inherit'});
+execFileSync(process.execPath,['scripts/verify.mjs',abs,String(w),String(h),String(p.duration)],{stdio:'inherit'});
+const metadata=JSON.parse(execFileSync('ffprobe',['-v','error','-show_streams','-show_format','-of','json',abs],{encoding:'utf8'}));
+writeFileSync(abs+'.qa.json',JSON.stringify({technical:'pass',visual:'pending-human-review',metadata},null,2));

@@ -1,6 +1,4 @@
-# Production contract
-Every job must specify approved copy, aspect ratios, duration, brand assets, asset rights and output destination. Never invent prices, dates or endorsements.
-Keep private assets outside this public repository.
-Use frame-driven animation for deterministic renders; GSAP and Motion require explicit frame synchronization before integration.
-Acceptance: typecheck, successful render, ffprobe dimensions/duration/codec, visual review of first/middle/last frames, approved copy and logo comparison.
-Do not mark an adapter installed or tested without evidence.
+# Production and approval
+Every real job needs approved copy, source asset rights, correct brand palette/logo, target format and final human approval. No private customer content in the public repo or CI. The renderer never generates new faces or logos. Use original assets and contain mode when cropping is unacceptable.
+
+Automated acceptance: schema constraints, local asset existence/path safety, contrast, typecheck, render success, ffprobe duration/resolution/H.264. CI extracts early/mid/end frame previews. Human acceptance: read copy exactly against brief, inspect text overflow, safe zones, logo and faces, cropping, legibility, musical rights and audio mix. No automated OCR, visual identity or rights verification yet. QA report marks visual review pending.

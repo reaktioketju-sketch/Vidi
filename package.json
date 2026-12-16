@@ -1,11 +1,13 @@
 {
   "name": "vidi-motion-studio",
-  "version": "0.2.0",
+  "version": "0.7.0-rc.1",
   "private": true,
   "scripts": {
     "studio": "remotion studio src/index.tsx",
     "render": "remotion render src/index.tsx Promo out/promo.mp4",
-    "check": "tsc --noEmit"
+    "check": "tsc --noEmit",
+    "campaign": "node scripts/campaign.mjs",
+    "test": "node --test tests/*.test.mjs"
   },
   "dependencies": {
     "@remotion/cli": "4.0.300",

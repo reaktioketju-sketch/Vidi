@@ -1,0 +1,26 @@
+{
+  "template": "sports",
+  "brand": {
+    "name": "DEMO ARENA",
+    "background": "#10224b",
+    "accent": "#52dbfc",
+    "text": "#eaf5ff"
+  },
+  "headline": "Game night",
+  "detail": "The rink is ready.",
+  "cta": "Watch the action",
+  "media": {
+    "kind": "video",
+    "path": "generated/sports.mp4"
+  },
+  "duration": 6,
+  "fit": "contain",
+  "audio": "generated/test-tone.wav",
+  "captions": [
+    {
+      "start": 0.7,
+      "end": 2.8,
+      "text": "Demo caption"
+    }
+  ]
+}

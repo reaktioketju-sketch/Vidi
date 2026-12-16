@@ -5,3 +5,6 @@ node_modules/
 out/
 private/
 *.mp4
+public/jobs/
+public/generated/
+*.qa.json

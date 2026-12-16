@@ -1,0 +1,18 @@
+{
+  "template": "food",
+  "brand": {
+    "name": "DEMO KITCHEN",
+    "background": "#181510",
+    "accent": "#ffcf69",
+    "text": "#fff7ed"
+  },
+  "headline": "Burger Friday",
+  "detail": "Fresh from the grill",
+  "cta": "See the menu",
+  "media": {
+    "kind": "image",
+    "path": "demo/food.svg"
+  },
+  "duration": 6,
+  "fit": "contain"
+}
