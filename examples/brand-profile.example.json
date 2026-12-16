@@ -1,0 +1,12 @@
+{
+  "name": "Example restaurant",
+  "colors": {
+    "background": "#101820",
+    "accent": "#ffb547",
+    "text": "#ffffff"
+  },
+  "font": "Arial",
+  "logo": null,
+  "approvedCopy": [],
+  "privateAssetsDirectory": "private/"
+}
