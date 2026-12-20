@@ -1,4 +1,5 @@
 import * as T from 'three'
+import {OBJLoader} from 'three/addons/loaders/OBJLoader.js'
 import {gsap} from 'gsap'
 const {name,w,h,accent,bg,glow,brand,shots}=JOB
 const food=name==='Veturin',drink=name==='Alcocentrum'
@@ -67,6 +68,17 @@ if(food){
  const pen=c.getContext('2d');pen.fillStyle='#ffffff';pen.font='italic 900 238px sans-serif';pen.textAlign='center';pen.fillText('91',256,334)
  const number=mesh(new T.PlaneGeometry(2.6,2.6),0xffffff,.3)
  number.rotation.x=-Math.PI/2;number.material.map=new T.CanvasTexture(c);number.material.transparent=true
+}
+if(PRODUCT){
+ const model=new OBJLoader().parse(PRODUCT)
+ const box=new T.Box3().setFromObject(model)
+ const extent=box.getSize(new T.Vector3())
+ const scale=3/Math.max(extent.x,extent.y,extent.z)
+ model.position.copy(box.getCenter(new T.Vector3())).multiplyScalar(-scale)
+ model.scale.setScalar(scale)
+ model.traverse(o=>{if(o.isMesh)o.material=new T.MeshStandardMaterial({color:accent,roughness:.27,metalness:.48})})
+ group.clear()
+ group.add(model)
 }
 function frame(t){
  const [start,title,sub]=shots.filter(s=>s[0]<=t).at(-1)
