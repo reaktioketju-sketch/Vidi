@@ -1,0 +1,5 @@
+{
+ "Veturin":{"format":"square","brand":"VETURIN GRILLI & BAARI","accent":"#ffad29","bg":"#4d100a","glow":"#bb4216","notes":[110,165,220,196],"shots":[[0,"NÄLKÄ?","HYVINKÄÄ"],[3,"KERROS KERRALLAAN","GRILLISTÄ"],[6,"BURGERATERIA","RANSKALAISET + JUOMA"],[10,"10 €","BURGERATERIA"],[12,"TÄYSI KYMPPI","18.–20.12.2026    /    10 €"]]},
+ "Alcocentrum":{"format":"vertical","brand":"ALCOCENTRUM.EU","accent":"#ffdc93","bg":"#051413","glow":"#18635a","notes":[146.83,220,293.66,349.23],"shots":[[0,"NORD","BOTANICAL SERIES"],[3,"KATAJA","01   /   JUNIPER"],[6,"SITRUS","02   /   CITRUS"],[10,"NORD","BOTANICAL SERIES"],[12,"ALCOCENTRUM","ALCOCENTRUM.EU"]]},
+ "Trade":{"format":"wide","brand":"FANTASY HOCKEY     /     TRADE DESK","accent":"#62fcee","bg":"#040a20","glow":"#15459a","notes":[82.41,110,123.47,98],"shots":[[0,"TRADE ALERT","FANTASY HOCKEY"],[3,"NORTH CITY","LUOVUTTAA   /   #91"],[6,"WEST BAY","SAA HYÖKKÄÄJÄN"],[10,"ELIAS STORM","NORTH CITY   →   WEST BAY"],[12,"KAUPPA VAHVISTETTU","#91    /    ELIAS STORM"]]}
+}
